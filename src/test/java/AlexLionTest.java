@@ -1,5 +1,5 @@
-package com.example;
-
+import com.example.AlexLion;
+import com.example.Feline;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;
 import org.mockito.Mock;
@@ -15,21 +15,21 @@ class AlexLionTest {
     Feline mockFeline;
 
     @Test
-    void getKittens() throws Exception {
+    void getKittensAlexLionShowsZero() throws Exception {
         AlexLion alexLionlion = new AlexLion(mockFeline);
 
         assertEquals(0, alexLionlion.getKittens());
     }
 
     @Test
-    void getFriends() throws Exception {
+    void getFriendsAlexLionShowsAllFriends() throws Exception {
         AlexLion alexLionlion = new AlexLion(mockFeline);
 
         assertEquals(List.of("Марти", "Глория", "Мелман"), alexLionlion.getFriends());
     }
 
     @Test
-    void getPlaceOfLiving() throws Exception {
+    void getPlaceOfLivingAlexLionShowsNewYorkZoo() throws Exception {
         AlexLion alexLionlion = new AlexLion(mockFeline);
 
         assertEquals("Нью-Йоркский зоопарк", alexLionlion.getPlaceOfLiving());
